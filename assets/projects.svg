@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" role="img" aria-label="Selected Personal Projects">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+
+  <!-- grok-regkit -->
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="410.5" height="88.5" rx="12" fill="url(#pBg)" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="24" cy="30" r="5" fill="#3b82f6"/>
+    <text x="38" y="34" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">grok-regkit</text>
+    <rect x="326" y="18" width="66" height="22" rx="11" fill="#172554" stroke="#2563eb" stroke-opacity="0.7"/>
+    <text x="359" y="33" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">★ 151</text>
+    <text x="24" y="61" fill="#8b949e" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">xAI/Grok account toolkit — browser + hybrid, SSO &amp; OIDC export</text>
+    <text x="24" y="79" fill="#60a5fa" font-family="ui-monospace, Menlo, monospace" font-size="11">Python</text>
+  </g>
+
+  <!-- antigravity-swarm -->
+  <g transform="translate(428, 0)">
+    <rect x="0.75" y="0.75" width="410.5" height="88.5" rx="12" fill="url(#pBg)" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="24" cy="30" r="5" fill="#38bdf8"/>
+    <text x="38" y="34" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">antigravity-swarm</text>
+    <text x="24" y="61" fill="#8b949e" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Local-first multi-agent Swarm runtime, MCP server, CLI &amp; Web UI</text>
+    <text x="24" y="79" fill="#38bdf8" font-family="ui-monospace, Menlo, monospace" font-size="11">TypeScript</text>
+  </g>
+
+  <!-- beadline -->
+  <g transform="translate(0, 106)">
+    <rect x="0.75" y="0.75" width="410.5" height="88.5" rx="12" fill="url(#pBg)" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="24" cy="30" r="5" fill="#fb923c"/>
+    <text x="38" y="34" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">beadline</text>
+    <text x="24" y="61" fill="#8b949e" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Desktop task &amp; dependency board for AI coding with Beads sync</text>
+    <text x="24" y="79" fill="#fb923c" font-family="ui-monospace, Menlo, monospace" font-size="11">Python · Rust</text>
+  </g>
+
+  <!-- pstack-t3-code -->
+  <g transform="translate(428, 106)">
+    <rect x="0.75" y="0.75" width="410.5" height="88.5" rx="12" fill="url(#pBg)" stroke="#30363d" stroke-width="1.5"/>
+    <circle cx="24" cy="30" r="5" fill="#34d399"/>
+    <text x="38" y="34" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">pstack-t3-code</text>
+    <text x="24" y="61" fill="#8b949e" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Engineering workflow &amp; multi-model review playbooks for T3 Code</text>
+    <text x="24" y="79" fill="#34d399" font-family="ui-monospace, Menlo, monospace" font-size="11">TypeScript</text>
+  </g>
+</svg>
