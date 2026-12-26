@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156" role="img" aria-label="Open Source Contributions">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: vastsa/PI-Desktop -->
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="266.5" height="154.5" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="url(#barBlue)"/>
+    <text x="20" y="34" fill="#8b949e" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">vastsa /</text>
+    <text x="20" y="57" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">PI-Desktop</text>
+    <rect x="184" y="22" width="64" height="22" rx="11" fill="#1f2937" stroke="#374151"/>
+    <text x="216" y="37" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">★ 8.8k</text>
+    <text x="20" y="86" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Transcript retention, file ref</text>
+    <text x="20" y="104" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">parsing &amp; Win ZIP updater</text>
+    <rect x="20" y="121" width="104" height="21" rx="6" fill="#2e1065" stroke="#6d28d9" stroke-opacity="0.7"/>
+    <text x="72" y="135" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">● 3 PRs MERGED</text>
+  </g>
+
+  <!-- Card 2: Soju06/codex-lb -->
+  <g transform="translate(286, 0)">
+    <rect x="0.75" y="0.75" width="266.5" height="154.5" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="url(#barPurple)"/>
+    <text x="20" y="34" fill="#8b949e" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">Soju06 /</text>
+    <text x="20" y="57" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">codex-lb</text>
+    <rect x="184" y="22" width="64" height="22" rx="11" fill="#1f2937" stroke="#374151"/>
+    <text x="216" y="37" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">★ 3.6k</text>
+    <text x="20" y="86" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Local pre-dispatch refusal</text>
+    <text x="20" y="104" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">fix (HTTP 503 vs empty 200)</text>
+    <rect x="20" y="121" width="104" height="21" rx="6" fill="#2e1065" stroke="#6d28d9" stroke-opacity="0.7"/>
+    <text x="72" y="135" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">● PR #2872</text>
+  </g>
+
+  <!-- Card 3: study8677/repobrain -->
+  <g transform="translate(572, 0)">
+    <rect x="0.75" y="0.75" width="266.5" height="154.5" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.5"/>
+    <rect x="20" y="0" width="90" height="3" rx="1.5" fill="url(#barGreen)"/>
+    <text x="20" y="34" fill="#8b949e" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600">study8677 /</text>
+    <text x="20" y="57" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">repobrain</text>
+    <rect x="184" y="22" width="64" height="22" rx="11" fill="#1f2937" stroke="#374151"/>
+    <text x="216" y="37" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">★ 1.4k</text>
+    <text x="20" y="86" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">Added `ag clean` CLI command</text>
+    <text x="20" y="104" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5">and __main__ entry protector</text>
+    <rect x="20" y="121" width="104" height="21" rx="6" fill="#2e1065" stroke="#6d28d9" stroke-opacity="0.7"/>
+    <text x="72" y="135" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">● PR #37</text>
+  </g>
+</svg>
