@@ -1,41 +1,72 @@
-# Hi, I'm SunkenCost 👋
+<div align="center">
 
-Building **AI apps, developer tools, and workflow automation** — and contributing bug fixes to open-source AI/devtool projects.
+<img src="./assets/hero.svg" alt="SunkenCost" width="100%" />
 
-[![Blog](https://img.shields.io/badge/Blog-sunkcost.me-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://sunkcost.me)
-[![GitHub](https://img.shields.io/badge/GitHub-@SunkenCost-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SunkenCost)
+<br/>
+
+[![Blog](https://img.shields.io/badge/Blog-sunkcost.me-0d1117?style=for-the-badge&logo=googlechrome&logoColor=60a5fa)](https://sunkcost.me)
+[![GitHub](https://img.shields.io/badge/GitHub-@SunkenCost-0d1117?style=for-the-badge&logo=github&logoColor=f0f6fc)](https://github.com/SunkenCost)
+
+</div>
+
+```ts
+const sunkencost = {
+  focus: ["AI Applications", "Developer Tools", "Workflow Automation"],
+  languages: ["Python", "TypeScript", "Rust"],
+  openSource: ["vastsa/PI-Desktop (8.8k★)", "Soju06/codex-lb (3.6k★)", "study8677/repobrain (1.4k★)"],
+  currentlyBuilding: "Local-first multi-agent tools & real bug fixes",
+  blog: "https://sunkcost.me",
+};
+```
 
 ---
 
-### Open Source Contributions (Merged)
+### Open Source Contributions
 
-| Repository | Stars | What I shipped |
-|---|---|---|
-| **[vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop/pulls?q=is%3Apr+author%3ASunkenCost+is%3Amerged)** | ![Stars](https://img.shields.io/github/stars/vastsa/PI-Desktop?style=flat-square&label=%E2%98%85&color=1f6feb) | 3 merged PRs (`#1808`, `#1807`, `#1622`) — transcript activity retention, file reference parsing, Windows ZIP updater config |
-| **[Soju06/codex-lb](https://github.com/Soju06/codex-lb/pull/2872)** | ![Stars](https://img.shields.io/github/stars/Soju06/codex-lb?style=flat-square&label=%E2%98%85&color=1f6feb) | `#2872` — mark retry-circuit suppression as local pre-dispatch refusal so native Codex clients get HTTP 503 instead of empty 200 |
-| **[study8677/repobrain](https://github.com/study8677/repobrain/pull/37)** | ![Stars](https://img.shields.io/github/stars/study8677/repobrain?style=flat-square&label=%E2%98%85&color=1f6feb) | `#37` — add `ag clean` command and `__main__` protector |
+<img src="./assets/oss-impact.svg" alt="Open Source Contributions" width="100%" />
+
+<div align="center">
+  <sub>
+    <a href="https://github.com/vastsa/PI-Desktop/pulls?q=is%3Apr+author%3ASunkenCost+is%3Amerged">PI-Desktop (#1808 · #1807 · #1622)</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/Soju06/codex-lb/pull/2872">codex-lb (#2872)</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/study8677/repobrain/pull/37">repobrain (#37)</a>
+  </sub>
+</div>
 
 ---
 
 ### Selected Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[grok-regkit](https://github.com/SunkenCost/grok-regkit)** ![Stars](https://img.shields.io/github/stars/SunkenCost/grok-regkit?style=flat-square&label=%E2%98%85&color=1f6feb) | xAI/Grok account registration toolkit (browser + hybrid, SSO + CPA OIDC export) | `Python` |
-| **[antigravity-swarm](https://github.com/SunkenCost/antigravity-swarm)** | Standalone, local-first multi-agent Swarm runtime, MCP server, CLI, and live Web UI | `TypeScript` |
-| **[beadline](https://github.com/SunkenCost/beadline)** | Local-first desktop task & dependency board for AI-assisted coding with Beads sync | `Python` `Rust` |
-| **[pstack-t3-code](https://github.com/SunkenCost/pstack-t3-code)** | Rigorous engineering workflow & multi-model review playbooks adapted for T3 Code | `TypeScript` |
+<img src="./assets/projects.svg" alt="Selected Projects" width="100%" />
+
+<div align="center">
+  <sub>
+    <a href="https://github.com/SunkenCost/grok-regkit">grok-regkit</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/SunkenCost/antigravity-swarm">antigravity-swarm</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/SunkenCost/beadline">beadline</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/SunkenCost/pstack-t3-code">pstack-t3-code</a>
+  </sub>
+</div>
 
 ---
 
 ### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Rust](https://img.shields.io/badge/Rust-161b22?style=for-the-badge&logo=rust&logoColor=f0f6fc)
+![Vue.js](https://img.shields.io/badge/Vue.js-161b22?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![GitHub Actions](https://img.shields.io/badge/Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032)
+
+</div>
