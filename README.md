@@ -1,47 +1,35 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="SunkenCost" src="./assets/banner-light.svg" width="100%" />
+</picture>
 
-<img src="./assets/hero.svg" alt="SunkenCost" width="100%" />
+<br />
 
-<br/>
+Independent engineer building AI applications, developer tools, and workflow automation.
+I care about small, sharp software and real bug fixes over hype.
 
-[![Blog](https://img.shields.io/badge/sunkcost.me-05070d?style=for-the-badge&logo=googlechrome&logoColor=60a5fa&labelColor=0f172a)](https://sunkcost.me)
-[![GitHub](https://img.shields.io/badge/@SunkenCost-05070d?style=for-the-badge&logo=github&logoColor=f8fafc&labelColor=0f172a)](https://github.com/SunkenCost)
+[sunkcost.me](https://sunkcost.me) &nbsp;/&nbsp; [@SunkenCost](https://github.com/SunkenCost)
 
-<br/>
+<br />
 
-<img src="./assets/ship-log.svg" alt="Upstream Open Source Contributions" width="100%" />
+#### Open Source
 
-<sub>
-  <a href="https://github.com/Soju06/codex-lb/pull/2872">codex-lb#2872</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/vastsa/PI-Desktop/pulls?q=is%3Apr+author%3ASunkenCost+is%3Amerged">PI-Desktop (3 PRs)</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/study8677/repobrain/pull/37">repobrain#37</a>
-</sub>
+- **[vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop/pulls?q=is%3Apr+author%3ASunkenCost+is%3Amerged)** `8.8k★` — Three merged PRs (`#1808`, `#1807`, `#1622`) on transcript state, file reference parsing, and Windows packaging.
+- **[Soju06/codex-lb](https://github.com/Soju06/codex-lb/pull/2872)** `3.6k★` — Merged `#2872`, classifying retry-circuit suppression as a local pre-dispatch refusal so clients receive HTTP 503 instead of an empty 200.
+- **[study8677/repobrain](https://github.com/study8677/repobrain/pull/37)** `1.4k★` — Merged `#37`, adding `ag clean` and `__main__` guard protection.
 
-<br/><br/>
+<br />
 
-<img src="./assets/projects.svg" alt="Selected Projects" width="100%" />
+#### Projects
 
-<sub>
-  <a href="https://github.com/SunkenCost/grok-regkit">grok-regkit</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/SunkenCost/antigravity-swarm">antigravity-swarm</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/SunkenCost/beadline">beadline</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/SunkenCost/pstack-t3-code">pstack-t3-code</a>
-</sub>
+- **[grok-regkit](https://github.com/SunkenCost/grok-regkit)** `151★` — Account registration toolkit for xAI/Grok with browser and hybrid workflows, SSO, and OIDC export.
+- **[antigravity-swarm](https://github.com/SunkenCost/antigravity-swarm)** — Local-first multi-agent runtime, MCP server, CLI, and web console.
+- **[beadline](https://github.com/SunkenCost/beadline)** — Desktop task and dependency board for AI-assisted coding, written in Python and Rust.
+- **[pstack-t3-code](https://github.com/SunkenCost/pstack-t3-code)** — Engineering workflow and multi-model review playbooks for T3 Code.
 
-<br/><br/>
+<br />
 
-![Python](https://img.shields.io/badge/Python-0b1120?style=flat-square&logo=python&logoColor=38bdf8)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b1120?style=flat-square&logo=typescript&logoColor=60a5fa)
-![Rust](https://img.shields.io/badge/Rust-0b1120?style=flat-square&logo=rust&logoColor=f8fafc)
-![Vue](https://img.shields.io/badge/Vue-0b1120?style=flat-square&logo=vuedotjs&logoColor=34d399)
-![Node.js](https://img.shields.io/badge/Node.js-0b1120?style=flat-square&logo=nodedotjs&logoColor=4ade80)
-![FastAPI](https://img.shields.io/badge/FastAPI-0b1120?style=flat-square&logo=fastapi&logoColor=2dd4bf)
-![Docker](https://img.shields.io/badge/Docker-0b1120?style=flat-square&logo=docker&logoColor=38bdf8)
-![GitHub Actions](https://img.shields.io/badge/Actions-0b1120?style=flat-square&logo=githubactions&logoColor=818cf8)
+#### Stack
 
-</div>
+`Python` &nbsp;`TypeScript` &nbsp;`Rust` &nbsp;`Vue` &nbsp;`Node.js` &nbsp;`FastAPI` &nbsp;`Docker` &nbsp;`GitHub Actions`
